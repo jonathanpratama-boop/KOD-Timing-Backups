@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T20:52:55.151551+00:00",
+  "as_of": "2026-11-30T21:02:58.840439+00:00",
   "credits": {},
   "feed": {
     "api_calls": 135,
@@ -9,7 +9,7 @@
     "credit_budget_usd": 55.0,
     "credit_expiry_at": "2026-12-03T13:41:10+00:00",
     "development_count": 20,
-    "discovered_count": 185,
+    "discovered_count": 186,
     "excluded_count": 181,
     "extraction_attempted_count": 21,
     "fetch_error_count": 0,
@@ -29,18 +29,23 @@
         "reason": "Confirm the issuer and its US listing.",
         "status": "IDENTITY_UNKNOWN",
         "title": "Innocan Pharma Reports Strong Third Quarter 2026 Results, with Revenue Growth of 13.9%"
+      },
+      {
+        "reason": "Confirm the issuer and its US listing.",
+        "status": "IDENTITY_UNKNOWN",
+        "title": "QYOU MEDIA REPORTS RECORD Q3 FY2026 REVENUE AND NET PROFIT; ADJUSTED EBITDA APPROACHES $1 MILLION"
       }
     ],
-    "prospective_count": 165,
+    "prospective_count": 166,
     "replay_api_calls": 95,
     "replay_api_estimated_usd": 7.500603,
     "review_closed_count": 34,
-    "review_pending_count": 3,
+    "review_pending_count": 4,
     "screened_out_count": 136,
     "source_scope": "PRNewswire earnings RSS observed releases; retained issuer wire archive, not all SEC filings",
     "started_at": "2026-11-16T10:51:25.028121+00:00",
     "state": "RUNNING",
-    "updated_at": "2026-11-30T20:52:54.782503+00:00"
+    "updated_at": "2026-11-30T21:02:58.420020+00:00"
   },
   "historical_replay": {
     "expansion": {
