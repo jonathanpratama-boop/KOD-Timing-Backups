@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T11:40:34.247293+00:00",
+  "as_of": "2026-12-03T11:50:42.104056+00:00",
   "credits": {},
   "feed": {
     "api_calls": 139,
@@ -9,7 +9,7 @@
     "credit_budget_usd": 55.0,
     "credit_expiry_at": "2026-12-03T13:41:10+00:00",
     "development_count": 20,
-    "discovered_count": 209,
+    "discovered_count": 210,
     "excluded_count": 197,
     "extraction_attempted_count": 24,
     "fetch_error_count": 0,
@@ -69,18 +69,23 @@
         "reason": "Confirm the issuer and its US listing.",
         "status": "IDENTITY_UNKNOWN",
         "title": "HORMEL FOODS REPORTS FOURTH QUARTER AND FULL-YEAR FISCAL 2026 RESULTS"
+      },
+      {
+        "reason": "Confirm the issuer and its US listing.",
+        "status": "IDENTITY_UNKNOWN",
+        "title": "Kroger Reports Third Quarter 2026 Results and Updates Guidance for 2026"
       }
     ],
-    "prospective_count": 189,
+    "prospective_count": 190,
     "replay_api_calls": 95,
     "replay_api_estimated_usd": 7.500603,
     "review_closed_count": 34,
-    "review_pending_count": 11,
+    "review_pending_count": 12,
     "screened_out_count": 152,
     "source_scope": "PRNewswire earnings RSS observed releases; retained issuer wire archive, not all SEC filings",
     "started_at": "2026-11-16T10:51:25.028121+00:00",
     "state": "RUNNING",
-    "updated_at": "2026-12-03T11:40:33.701281+00:00"
+    "updated_at": "2026-12-03T11:50:41.694169+00:00"
   },
   "historical_replay": {
     "expansion": {
