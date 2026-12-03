@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-03T10:59:39.838336+00:00",
+  "as_of": "2026-12-03T11:10:14.750050+00:00",
   "credits": {},
   "feed": {
-    "api_calls": 138,
-    "api_estimated_usd": 11.297712999999998,
-    "api_remaining_estimate_usd": 43.232287,
+    "api_calls": 139,
+    "api_estimated_usd": 11.362127999999998,
+    "api_remaining_estimate_usd": 43.167872,
     "candidate_count": 18,
     "credit_budget_usd": 55.0,
     "credit_expiry_at": "2026-12-03T13:41:10+00:00",
     "development_count": 20,
-    "discovered_count": 206,
+    "discovered_count": 208,
     "excluded_count": 197,
-    "extraction_attempted_count": 23,
+    "extraction_attempted_count": 24,
     "fetch_error_count": 0,
-    "live_api_calls": 43,
+    "live_api_calls": 44,
     "pending_reviews": [
       {
         "reason": "Find an earlier forecast for the same fiscal year and accounting basis.",
@@ -54,18 +54,28 @@
         "reason": "Confirm the issuer and its US listing.",
         "status": "IDENTITY_UNKNOWN",
         "title": "American Outdoor Brands, Inc. Reports Second Quarter Fiscal 2027 Financial Results"
+      },
+      {
+        "reason": "Find an earlier forecast for the same fiscal year and accounting basis.",
+        "status": "MISSING_PRIOR",
+        "title": "Canadian Solar Reports Third Quarter 2026 Results"
+      },
+      {
+        "reason": "Verify the extracted figures against the release.",
+        "status": "EXTRACTION_REJECTED",
+        "title": "BRP PRESENTS ITS THIRD QUARTER RESULTS FOR FISCAL YEAR 2027"
       }
     ],
-    "prospective_count": 186,
+    "prospective_count": 188,
     "replay_api_calls": 95,
     "replay_api_estimated_usd": 7.500603,
     "review_closed_count": 34,
-    "review_pending_count": 8,
+    "review_pending_count": 10,
     "screened_out_count": 152,
     "source_scope": "PRNewswire earnings RSS observed releases; retained issuer wire archive, not all SEC filings",
     "started_at": "2026-11-16T10:51:25.028121+00:00",
     "state": "RUNNING",
-    "updated_at": "2026-12-03T10:59:39.427982+00:00"
+    "updated_at": "2026-12-03T11:10:14.108321+00:00"
   },
   "historical_replay": {
     "expansion": {
