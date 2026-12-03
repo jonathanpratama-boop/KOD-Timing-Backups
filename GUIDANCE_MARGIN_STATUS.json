@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T21:04:47.979243+00:00",
+  "as_of": "2026-12-03T21:15:29.876796+00:00",
   "credits": {},
   "feed": {
     "api_calls": 139,
@@ -9,7 +9,7 @@
     "credit_budget_usd": 55.0,
     "credit_expiry_at": "2026-12-03T13:41:10+00:00",
     "development_count": 20,
-    "discovered_count": 211,
+    "discovered_count": 214,
     "excluded_count": 198,
     "extraction_attempted_count": 24,
     "fetch_error_count": 0,
@@ -74,18 +74,28 @@
         "reason": "Confirm the issuer and its US listing.",
         "status": "IDENTITY_UNKNOWN",
         "title": "Kroger Reports Third Quarter 2026 Results and Updates Guidance for 2026"
+      },
+      {
+        "reason": "Check the remaining earlier releases from this issuer.",
+        "status": "INCOMPLETE_INVENTORY",
+        "title": "Guidewire Announces First Quarter Fiscal Year 2027 Financial Results"
+      },
+      {
+        "reason": "Check the remaining earlier releases from this issuer.",
+        "status": "INCOMPLETE_INVENTORY",
+        "title": "Docusign Announces Third Quarter Fiscal 2027 Financial Results; Company Increases Fiscal Year 2027 Guidance for Revenue, ARR and IAM's Percentage of Total ARR"
       }
     ],
-    "prospective_count": 191,
+    "prospective_count": 194,
     "replay_api_calls": 95,
     "replay_api_estimated_usd": 7.500603,
     "review_closed_count": 34,
-    "review_pending_count": 12,
+    "review_pending_count": 14,
     "screened_out_count": 153,
     "source_scope": "PRNewswire earnings RSS observed releases; retained issuer wire archive, not all SEC filings",
     "started_at": "2026-11-16T10:51:25.028121+00:00",
     "state": "RUNNING",
-    "updated_at": "2026-12-03T21:04:47.562416+00:00"
+    "updated_at": "2026-12-03T21:15:29.462799+00:00"
   },
   "historical_replay": {
     "expansion": {
