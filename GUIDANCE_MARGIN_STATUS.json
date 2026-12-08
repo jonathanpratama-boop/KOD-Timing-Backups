@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T17:59:57.771869+00:00",
+  "as_of": "2026-12-08T18:10:01.732764+00:00",
   "credits": {},
   "feed": {
     "api_calls": 139,
@@ -100,7 +100,7 @@
     "source_scope": "PRNewswire earnings RSS observed releases; retained issuer wire archive, not all SEC filings",
     "started_at": "2026-11-16T10:51:25.028121+00:00",
     "state": "RUNNING",
-    "updated_at": "2026-12-08T17:59:57.380195+00:00"
+    "updated_at": "2026-12-08T18:10:00.875703+00:00"
   },
   "historical_replay": {
     "expansion": {
