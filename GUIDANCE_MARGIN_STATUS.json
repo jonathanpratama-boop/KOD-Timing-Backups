@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T21:11:38.405923+00:00",
+  "as_of": "2026-12-08T21:21:44.107021+00:00",
   "credits": {},
   "feed": {
     "api_calls": 139,
@@ -9,7 +9,7 @@
     "credit_budget_usd": 55.0,
     "credit_expiry_at": "2026-12-03T13:41:10+00:00",
     "development_count": 20,
-    "discovered_count": 225,
+    "discovered_count": 226,
     "excluded_count": 205,
     "extraction_attempted_count": 24,
     "fetch_error_count": 0,
@@ -101,7 +101,7 @@
         "title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026"
       }
     ],
-    "prospective_count": 205,
+    "prospective_count": 206,
     "replay_api_calls": 95,
     "replay_api_estimated_usd": 7.500603,
     "review_closed_count": 34,
@@ -110,7 +110,7 @@
     "source_scope": "PRNewswire earnings RSS observed releases; retained issuer wire archive, not all SEC filings",
     "started_at": "2026-11-16T10:51:25.028121+00:00",
     "state": "RUNNING",
-    "updated_at": "2026-12-08T21:11:38.012970+00:00"
+    "updated_at": "2026-12-08T21:21:43.446367+00:00"
   },
   "historical_replay": {
     "expansion": {
@@ -252,12 +252,12 @@
       }
     },
     "informative_admissions": 0,
-    "last_record_at": "2026-12-07T21:29:33.023530+00:00",
+    "last_record_at": "2026-12-08T21:21:43.887578+00:00",
     "missed_entries": 0,
     "missing_terminal_outcomes": 0,
     "modeled_net_pnl_usd": {
-      "revenue": "12.797206019126892565508829",
-      "revenue_and_margin": "12.797206019126892565508829"
+      "revenue": "52.391805854496548579588426",
+      "revenue_and_margin": "52.391805854496548579588426"
     },
     "policy": {
       "capital_per_arm_usd": "10000",
