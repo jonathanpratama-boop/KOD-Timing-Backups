@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T21:14:06.451803+00:00",
+  "as_of": "2026-12-09T21:24:13.931848+00:00",
   "credits": {},
   "feed": {
     "api_calls": 139,
@@ -9,8 +9,8 @@
     "credit_budget_usd": 55.0,
     "credit_expiry_at": "2026-12-03T13:41:10+00:00",
     "development_count": 20,
-    "discovered_count": 228,
-    "excluded_count": 207,
+    "discovered_count": 231,
+    "excluded_count": 208,
     "extraction_attempted_count": 24,
     "fetch_error_count": 0,
     "live_api_calls": 44,
@@ -99,18 +99,23 @@
         "reason": "Check the remaining earlier releases from this issuer.",
         "status": "INCOMPLETE_INVENTORY",
         "title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026"
+      },
+      {
+        "reason": "Confirm the issuer and its US listing.",
+        "status": "IDENTITY_UNKNOWN",
+        "title": "Kewaunee Scientific Reports Results for Second Quarter of Fiscal Year 2027"
       }
     ],
-    "prospective_count": 208,
+    "prospective_count": 211,
     "replay_api_calls": 95,
     "replay_api_estimated_usd": 7.500603,
     "review_closed_count": 34,
-    "review_pending_count": 17,
-    "screened_out_count": 162,
+    "review_pending_count": 18,
+    "screened_out_count": 163,
     "source_scope": "PRNewswire earnings RSS observed releases; retained issuer wire archive, not all SEC filings",
     "started_at": "2026-11-16T10:51:25.028121+00:00",
     "state": "RUNNING",
-    "updated_at": "2026-12-09T21:14:06.024985+00:00"
+    "updated_at": "2026-12-09T21:24:13.142496+00:00"
   },
   "historical_replay": {
     "expansion": {
@@ -252,12 +257,12 @@
       }
     },
     "informative_admissions": 0,
-    "last_record_at": "2026-12-08T21:21:43.887578+00:00",
+    "last_record_at": "2026-12-09T21:24:13.628296+00:00",
     "missed_entries": 0,
     "missing_terminal_outcomes": 0,
     "modeled_net_pnl_usd": {
-      "revenue": "52.391805854496548579588426",
-      "revenue_and_margin": "52.391805854496548579588426"
+      "revenue": "60.348146926503916607908376",
+      "revenue_and_margin": "60.348146926503916607908376"
     },
     "policy": {
       "capital_per_arm_usd": "10000",
