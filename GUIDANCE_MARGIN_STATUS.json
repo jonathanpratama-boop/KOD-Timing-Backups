@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T21:16:34.615616+00:00",
+  "as_of": "2026-12-10T21:26:41.878663+00:00",
   "credits": {},
   "feed": {
     "api_calls": 139,
@@ -120,7 +120,7 @@
     "source_scope": "PRNewswire earnings RSS observed releases; retained issuer wire archive, not all SEC filings",
     "started_at": "2026-11-16T10:51:25.028121+00:00",
     "state": "RUNNING",
-    "updated_at": "2026-12-10T21:16:34.266014+00:00"
+    "updated_at": "2026-12-10T21:26:41.220039+00:00"
   },
   "historical_replay": {
     "expansion": {
@@ -262,12 +262,12 @@
       }
     },
     "informative_admissions": 0,
-    "last_record_at": "2026-12-09T21:24:13.628296+00:00",
+    "last_record_at": "2026-12-10T21:26:41.641080+00:00",
     "missed_entries": 0,
     "missing_terminal_outcomes": 0,
     "modeled_net_pnl_usd": {
-      "revenue": "60.348146926503916607908376",
-      "revenue_and_margin": "60.348146926503916607908376"
+      "revenue": "21.034419621101662650447959",
+      "revenue_and_margin": "21.034419621101662650447959"
     },
     "policy": {
       "capital_per_arm_usd": "10000",
